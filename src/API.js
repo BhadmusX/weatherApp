@@ -1,7 +1,6 @@
 import { loadingstate } from "./UI.js";
 const apikey = "K9FNGUBZYLCU2ZYH4JXGQBFTN";
 
-  let fetching = false;
    export async function getweather(searchitem) {
 
     loadingstate(true)
