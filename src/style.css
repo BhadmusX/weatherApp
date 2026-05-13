@@ -45,6 +45,10 @@ header{
     width: 200px;
     background-color: #1B1B1C;
     border:  1px solid #474746;
+    color: #E5E2E1;
+     font-family: 'JetBrains Mono';
+    font-weight: 500;
+    font-size: clamp(0.5rem, 4vw, 1rem);
 }
 #searchinput::placeholder{
     color: #474746;
@@ -59,6 +63,12 @@ header{
     font-family: 'JetBrains Mono';
     font-weight: 400;
     font-size: clamp(1rem, 4vw, 1.2rem);
+}
+.welcometext{
+     font-size: clamp(1rem, 3vw, 0.7rem);
+    font-family: 'JetBrains Mono';
+    font-weight: 400;
+    color: #E5E2E1;
 }
 .currentlocaname{
      font-family: 'Geist';
