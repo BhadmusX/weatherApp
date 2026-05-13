@@ -1,0 +1,208 @@
+/* geist-regular - latin */
+@font-face {
+  font-display: swap; 
+  font-family: 'Geist';
+  font-style: normal;
+  font-weight: 400;
+  src: url('./font/geist-v4-latin-regular.woff2') format('woff2'); 
+}
+/* jetbrains-mono-regular - latin */
+@font-face {
+  font-display: swap; 
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400;
+  src: url('./font/jetbrains-mono-v24-latin-regular.woff2') format('woff2'); 
+}
+body{
+    background-color: #121212;
+    color: white;
+    margin: 0;
+} 
+.container{
+  padding-left: 10px;
+  padding-right: 10px;
+}
+header{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    gap: 5px;
+    border-bottom: 0.3px solid #787776;
+    padding: 10px;
+}
+.appname{
+    color: #81AAFF;
+     font-family: 'JetBrains Mono';
+    font-weight: 500;
+    font-size: clamp(1.5rem, 4vw, 2.5rem);
+}
+#searchinput{
+    border-radius: 7px;
+    padding: 10px 10px;
+    max-width: 300px;
+    width: 200px;
+    background-color: #1B1B1C;
+    border:  1px solid #474746;
+}
+#searchinput::placeholder{
+    color: #474746;
+}
+.top-section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.text{
+    font-family: 'JetBrains Mono';
+    font-weight: 400;
+    font-size: clamp(1rem, 4vw, 1.2rem);
+}
+.currentlocaname{
+     font-family: 'Geist';
+  font-style: normal;
+  font-weight: 700;
+  font-size: clamp(2rem, 4vw, 1.5rem);
+}
+.currentlocation{
+    padding-top: 20px;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding-bottom: 20px;
+}
+.currentlocation h1, h3 {
+    margin: 0;
+}
+.temp{
+    font-size: clamp(3rem, 4vw, 2.5rem);
+    font-family: 'Geist';
+    font-weight: bold;
+    color: #E5E2E1;
+}
+.icondiv{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.icon{
+    color: #81AAFF !important;
+}
+.icontext{
+     font-family: 'JetBrains Mono';
+    font-weight: 300;
+    font-size: clamp(0.8rem, 4vw, 1.1rem);
+}
+.weather-img{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 300px;
+    height: 400px;
+}
+.weatherimg{
+    width: 100%;
+    height: 100%;
+    border-radius: 7px;
+}
+.overview{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 40px;
+}
+.todays-overview{
+    background-color: #1C1B1B;
+    width: 300px;
+    height: 200px;
+    border-radius: 7px;
+    padding: 10px;
+    box-sizing: border-box; 
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: flex-start;
+    gap: 30px;
+    padding: 20px;
+}
+.today-head{
+     font-size: clamp(0.7rem, 3vw, 1rem);
+    font-family: 'JetBrains Mono';
+    font-weight: 400;
+    color: #929090;
+}
+.today-div{
+display: flex;
+flex-direction: column;
+gap: 10px;
+width: 100%;
+}
+.sunrise-div, .sunset-div{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    font-size: clamp(0.7rem, 3vw, 1rem);
+    font-family: 'JetBrains Mono';
+    font-weight: 400;
+    color: #929090;
+}
+.sunrise-text2, .sunset-text2{
+    color: #C8C6C5;
+}
+.info-section{
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ flex-direction: column;
+ gap: 20px;
+ margin-top: 40px;
+ margin-bottom: 40px;
+}
+.humidity, .wind_speed, .feels_like{
+    background-color: #1C1B1B;
+    width: 300px;
+    height: 120px;
+    border-radius: 7px;
+    padding: 10px;
+    box-sizing: border-box;
+}
+.fa-solid{
+    color: #81AAFF;
+}
+.humid_head, .wind_head, .feel_head{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.humidhead_text, .windhead_text, .feelhead_text{
+    font-size: clamp(0.7rem, 3vw, 1rem);
+    font-family: 'JetBrains Mono';
+    font-weight: 400;
+    color: #929090;
+}
+.humidtext_rate, .windtext_rate, .feeltext_rate{
+    font-size: clamp(1.5rem, 4vw, 2rem);
+    font-family: 'Geist';
+    font-family: 700;
+    color: #E5E2E1;
+}
+.wind-span{
+    font-size: clamp(1rem, 3vw, 0.7rem);
+    font-family: 'JetBrains Mono';
+    font-weight: 400;
+    color: #E5E2E1;
+}
+.error{
+    font-size: clamp(1rem, 3vw, 0.7rem);
+    font-family: 'JetBrains Mono';
+    font-weight: 400;
+    color: #E5E2E1;
+}
