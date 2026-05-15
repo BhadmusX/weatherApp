@@ -14,6 +14,7 @@ const weatherdiv = document.querySelector(".weather-img");
 const infosection = document.querySelector(".info-section");
 const topsection = document.querySelector(".top-section");
 const overview = document.querySelector(".overview");
+const welcomediv = document.querySelector(".welcomediv");
 const iconmap = {
     "clear-day": "wi-day-sunny",
     "clear-night": "wi-night-clear",
@@ -39,13 +40,14 @@ export async function renderweather(data){
         return;
    } }
 
+ 
    
-
     infosection.innerHTML = "";
      topsection.innerHTML = "";
  current_loca.innerHTML = "";
  weatherdiv.innerHTML = "";
  overview.innerHTML = "";
+ welcomediv.innerHTML = "";
     const text = document.createElement("h3");
     const currentLocName = document.createElement("h1");
     const temp = document.createElement("h1");
@@ -93,8 +95,9 @@ export async function renderweather(data){
 
 
     topsection.appendChild(current_loca);
-topsection.appendChild(weatherdiv);
-    current_loca.appendChild(text);
+    topsection.appendChild(weatherdiv);   
+     topsection.appendChild(overview);    
+     current_loca.appendChild(text);
     current_loca.appendChild(currentLocName);
     current_loca.appendChild(temp);
     current_loca.appendChild(icondiv);
